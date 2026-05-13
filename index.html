@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 5 Months Together</title>
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+            overflow-x: hidden;
+            background: #000;
+        }
+
+        /* خلفية الجالاكسي */
+        .bg {
+            background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%);
+            height: 100vh;
+            width: 100%;
+            position: fixed;
+            z-index: -1;
+        }
+
+        /* تأثير النجوم */
+        .stars {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/stardust.png');
+            animation: move-twinkle 50s linear infinite;
+        }
+
+        @keyframes move-twinkle {
+            from { background-position: 0 0; }
+            to { background-position: -10000px 5000px; }
+        }
+
+        .container {
+            text-align: center;
+            padding: 50px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        h1 {
+            font-size: 3rem;
+            text-shadow: 0 0 20px #ff0055;
+            margin-bottom: 20px;
+        }
+
+        .heart {
+            font-size: 50px;
+            color: #ff4d4d;
+            animation: beat 1s infinite alternate;
+        }
+
+        @keyframes beat {
+            to { transform: scale(1.2); }
+        }
+
+        .message-box {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            line-height: 1.8;
+            font-size: 1.2rem;
+            text-align: left;
+            margin-top: 30px;
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-style: italic;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg">
+        <div class="stars"></div>
+    </div>
+
+    <div class="container">
+        <div class="heart">❤️</div>
+        <h1>Happy 5 Months!</h1>
+        
+        <div class="message-box">
+            <p>My Dearest,</p>
+            <p>
+                Five months ago, my world changed in ways I never thought possible. They say time flies when you’re having fun, but with you, time feels like a beautiful dream that I never want to wake up from. From the very first moment we started this journey, you’ve been the light that brightens my darkest days and the peace in my most chaotic moments.
+            </p>
+            <p>
+                Every single day spent with you is a gift. I cherish the laughs we share, the small talks, and even the silent moments where just being near you is enough. You aren't just my girlfriend; you are my best friend, my soulmate, and my entire galaxy. Just like the stars above, my love for you is infinite and grows brighter with every passing second.
+            </p>
+            <p>
+                Thank you for choosing me, for staying by my side, and for loving me the way you do. I look forward to a thousand more months and a lifetime of making memories with you. Happy anniversary, my love.
+            </p>
+            <p style="text-align: right;">Forever Yours, ❤️</p>
+        </div>
+
+        <div class="footer">
+            "You are my favorite star in the entire universe."
+        </div>
+    </div>
+
+</body>
+</html>
